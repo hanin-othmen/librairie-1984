@@ -1,0 +1,5 @@
+/config.php
+/images/
+/xampp
+/phpmyadmin
+*.log
